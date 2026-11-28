@@ -30,5 +30,5 @@ ruff check .       # lint
 ```
 
 - Work on a branch and merge through a pull request. Don't commit to `main`.
-- The pre-commit hook and GitHub Actions CI both run lint and tests.
+- The pre-commit hook and GitHub Actions CI both run lint and tests. Activate the venv (`source .venv/bin/activate`) before committing, because the hook calls `ruff` and `pytest` from your active environment.
 - `.env` and `data/` are gitignored. Never commit secrets.
